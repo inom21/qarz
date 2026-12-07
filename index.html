@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4f5f7">
+<title>Учёт долгов</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3E%E2%82%BD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">₽</span>
+    <div class="brand-text">
+      <div class="brand-title">Учёт долгов</div>
+      <div class="brand-sub" id="syncChip">только на этом устройстве</div>
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <button class="btn btn-ghost" data-act="quick-pay">Платёж</button>
+    <button class="btn btn-primary" data-act="new-debt">+ Долг</button>
+  </div>
+</header>
+
+<main id="app" class="app"></main>
+
+<nav class="tabbar">
+  <a href="#/overview" data-tab="overview">
+    <svg viewBox="0 0 24 24"><path d="M4 13h7V4H4v9Zm0 7h7v-5H4v5Zm9 0h7V11h-7v9Zm0-16v5h7V4h-7Z"/></svg>
+    <span>Обзор</span>
+  </a>
+  <a href="#/debts" data-tab="debts">
+    <svg viewBox="0 0 24 24"><path d="M4 6h16v2H4V6Zm0 5h16v2H4v-2Zm0 5h10v2H4v-2Z"/></svg>
+    <span>Долги</span>
+  </a>
+  <a href="#/calc" data-tab="calc">
+    <svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 2v4h12V4H6Zm2 7h3v3H8v-3Zm5 0h3v3h-3v-3Zm-5 5h3v3H8v-3Zm5 0h3v3h-3v-3Z"/></svg>
+    <span>Расчёт</span>
+  </a>
+  <a href="#/rewards" data-tab="rewards">
+    <svg viewBox="0 0 24 24"><path d="M12 8.5 10.4 5H6a2 2 0 0 0-2 2v1h8.5v.5ZM4 10v8a2 2 0 0 0 2 2h5v-9H4Zm9 11h5a2 2 0 0 0 2-2v-8h-7v10Zm2.6-12.5L12 8.5V8h8.5v1A2 2 0 0 0 18 7h-.4Z"/></svg>
+    <span>Награды</span>
+  </a>
+  <a href="#/settings" data-tab="settings">
+    <svg viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm8.4 4c0 .5-.05.9-.13 1.4l2 1.6-2 3.4-2.3-1a8.3 8.3 0 0 1-2.4 1.4L15.2 21h-4l-.37-2.2a8.3 8.3 0 0 1-2.4-1.4l-2.3 1-2-3.4 2-1.6a8 8 0 0 1 0-2.8l-2-1.6 2-3.4 2.3 1a8.3 8.3 0 0 1 2.4-1.4L11.2 3h4l.37 2.2c.87.33 1.68.8 2.4 1.4l2.3-1 2 3.4-2 1.6c.08.5.13.9.13 1.4Z"/></svg>
+    <span>Ещё</span>
+  </a>
+</nav>
+
+<div id="modalRoot"></div>
+
+<script src="js/core.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/sheets.js"></script>
+<script src="js/pages-debts.js"></script>
+<script src="js/pages-main.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
